@@ -2,13 +2,30 @@
 
 ## Perfect
 
-### VLC Media player (Almost any platform)
+### VLC Media player
 
 Fully compatible with the video files, install and set it as the default media player (done by default if installed on Windows)
 
 ## Has issues
 
+### Any video player based on Mplayer or MPV
+
+Videos play fine, no subtitles
+
+### SMPlayer (Windows & Linux)
+
+Videos play fine, no subtitles
+
+### MPV
+
+I'm not sure if command line programs can be set to open by default
+Videos play fine, no subtitles
+
 ## Not compatible
+
+### Xine
+
+Reports that the file cannot be located while showing the .ts URL
 
 # Windows only
 
@@ -47,5 +64,9 @@ Can load the videos, however it requires the installation of the codec to play, 
 This installs non-free codecs
 
 This program is not compatible with subtitles
+
+### Kylin Videos
+
+Videos play fine, no subtitles
 
 ## Not compatible
