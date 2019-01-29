@@ -24,6 +24,10 @@ These are ordered by ease of use (Easiest to hardest)
 
 * Enter the following command in the command line or terminal, substituting anything contained between [] with the correct locations:
 
-* `ffmpeg -protocol_whitelist file,tcp,tls,http,https -i "[VIDEOLINK]" "[Place to save the video]"`
+* `ffmpeg -protocol_whitelist file,tcp,tls,http,https -i "[VIDEOLINK]" "[Place to save the video and name]"`
+
+* If you would like to directly save the video then this command will be a lot faster (It doesn't reencode the video and my browser typing this out is using more CPU resources)
+
+* `ffmpeg -protocol_whitelist file,tcp,tls,http,https -i "[VIDEOLINK]" -c copy "[Place to save the video and name]"`
 
 * It may take while depending on a few factors but when it's completed, it result in a downloaded video
